@@ -14,3 +14,6 @@ The original 256 m site, trail centerline, heightfield, canopy and controls are 
 
 ## v0.02.1 hotfix
 Renamed a reserved GLSL identifier that stopped the ground shader compiling on WebGL 2. Added a stock material fallback if the custom terrain shader is rejected, and disabled WebKit text selection and touch callouts on the game overlay. The v0.02 content and original v0.01 archive are unchanged.
+
+## v0.03 forest structure
+Four temperate tree archetypes (oak, maple, beech, hickory) plus saplings. Curved tapered trunk and branch tubes, buried root flares, species-specific bark and foliage cards, and independent height/width/tint variation. A continuous deterministic stand field controls grove density, relative age and regrowth; adult spacing is checked across chunk boundaries. The existing terrain, trail, rocks, ground plants, ground materials, controls and lighting are unchanged. Near and distant meshes share crown positions; saplings are near-range only. The v0.02.1 homepage is archived at woodland-v021.html.
