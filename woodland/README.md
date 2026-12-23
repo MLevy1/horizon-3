@@ -1,4 +1,4 @@
-# Horizon Woodland v0.01
+# Horizon Woodland v0.02
 A fixed 256 m × 256 m temperate woodland with a looping walking trail and non-playable surrounding woodland buffer, built as an independent browser prototype.
 - Keyboard: WASD or arrow keys; drag to look; Shift to jog. Touch: movement joystick and drag to look.
 - Graphics profiles change internal resolution, view distance, vegetation LOD and local shadow maps.
@@ -8,3 +8,6 @@ A fixed 256 m × 256 m temperate woodland with a looping walking trail and non-p
 - Three.js r160 is loaded from a pinned jsDelivr URL. An internet connection is needed for first load. All other content is generated client-side.
 - This is a rendering baseline: not photorealistic, no flying, excavation, construction, or planet simulation. Test actual FPS and visual quality on the intended iPad; graphics budgets are provisional.
 - The former index is retained at planetary-sandbox.html and the original scripts remain untouched.
+
+## v0.02 ground system
+The original 256 m site, trail centerline, heightfield, canopy and controls are unchanged. A separate ground module blends tiled leaf litter, soil, gravel, moss and grass from continuous moisture, openness and mineral fields, with a soft irregular trail shoulder. The close-range detail system uses four pooled instanced meshes for folded leaves, small stones, twigs and short vegetation, generated deterministically in 4 m cells. Meshes follow the rendered terrain triangles. Detail radius varies with graphics quality. No extra shadow maps or network assets. v0.01 remains accessible at woodland-v01.html.
