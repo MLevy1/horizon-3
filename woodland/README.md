@@ -11,3 +11,6 @@ A fixed 256 m × 256 m temperate woodland with a looping walking trail and non-p
 
 ## v0.02 ground system
 The original 256 m site, trail centerline, heightfield, canopy and controls are unchanged. A separate ground module blends tiled leaf litter, soil, gravel, moss and grass from continuous moisture, openness and mineral fields, with a soft irregular trail shoulder. The close-range detail system uses four pooled instanced meshes for folded leaves, small stones, twigs and short vegetation, generated deterministically in 4 m cells. Meshes follow the rendered terrain triangles. Detail radius varies with graphics quality. No extra shadow maps or network assets. v0.01 remains accessible at woodland-v01.html.
+
+## v0.02.1 hotfix
+Renamed a reserved GLSL identifier that stopped the ground shader compiling on WebGL 2. Added a stock material fallback if the custom terrain shader is rejected, and disabled WebKit text selection and touch callouts on the game overlay. The v0.02 content and original v0.01 archive are unchanged.
